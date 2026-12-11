@@ -1,934 +1,361 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mahmoud Nashaat | AI &amp; Data Engineer</title>
-<meta name="description" content="AI &amp; Data Engineer building practical AI systems, data pipelines, SQL data warehouses, and analytics solutions. Available for freelance work.">
-<meta name="author" content="Mahmoud Nashaat">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mahmoud Nashaat | Data Engineer</title>
+  <meta name="description" content="Mahmoud Nashaat is a Data Engineer focused on Python, SQL, Spark/PySpark, Azure, Databricks, data pipelines, dimensional modeling, and data quality, with supporting AI/ML and backend work.">
+  <meta name="author" content="Mahmoud Nashaat">
+  <meta name="theme-color" content="#111a24">
 
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="Mahmoud Nashaat | AI &amp; Data Engineer">
-<meta property="og:description" content="AI &amp; Data Engineer building practical AI systems, data pipelines, SQL data warehouses, and analytics solutions.">
-<meta property="og:url" content="https://mahmoudnashat950.github.io/">
-<meta property="og:site_name" content="Mahmoud Nashaat">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mahmoud Nashaat | Data Engineer">
+  <meta property="og:description" content="Data engineering with Python, SQL, Spark/PySpark, Azure, and Databricks, plus supporting AI/ML and backend work.">
+  <meta property="og:url" content="https://mahmoudnashat950.github.io/">
+  <meta property="og:site_name" content="Mahmoud Nashaat">
 
-<!-- Twitter -->
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Mahmoud Nashaat | AI &amp; Data Engineer">
-<meta name="twitter:description" content="AI &amp; Data Engineer building practical AI systems, data pipelines, SQL data warehouses, and analytics solutions.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mahmoud Nashaat | Data Engineer">
+  <meta name="twitter:description" content="Data engineering with Python, SQL, Spark/PySpark, Azure, and Databricks, plus supporting AI/ML and backend work.">
 
-<link rel="canonical" href="https://mahmoudnashat950.github.io/">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<meta name="theme-color" content="#15181C">
+  <link rel="canonical" href="https://mahmoudnashat950.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assests/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="css/styles.css">
-<noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Mahmoud Nashaat",
-  "jobTitle": "AI & Data Engineer",
-  "url": "https://mahmoudnashat950.github.io/",
-"sameAs": [
-  "https://github.com/MahmoudNashat950",
-  "https://www.linkedin.com/in/mahmoud-nashaat/"
-]
-}
-</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mahmoud Nashaat",
+    "jobTitle": "Data Engineer",
+    "url": "https://mahmoudnashat950.github.io/",
+    "sameAs": [
+      "https://github.com/MahmoudNashat950",
+      "https://www.linkedin.com/in/mahmoud-nashaat/"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-<a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:#15181C;color:#F3F4F1;padding:12px 18px;z-index:100;font-family:var(--font-display);">Skip to main content</a>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home" aria-label="Mahmoud Nashaat, home">
+        <span class="brand-mark" aria-hidden="true">M<span>.</span></span>
+        <span>Mahmoud Nashaat</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#projects">Work</a>
+        <a href="#focus">Focus</a>
+        <a href="#training">Training</a>
+        <a href="#education">Education</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="mailto:mahmoudnashat801@gmail.com">Let’s connect <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-<header class="site-nav">
-  <div class="nav-inner">
-    <a class="brand" href="#home" aria-label="Mahmoud Nashaat, home">
-      <span class="brand-mark" aria-hidden="true"></span>
-      Mahmoud Nashaat
-    </a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
-    <nav id="navLinks" class="nav-links" aria-label="Primary">
-      <a href="#home">Home</a>
-      <a href="#services">Services</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a class="btn btn-primary btn-sm nav-cta" href="#contact">Let's work together</a>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="container">
-      <div class="hero-anim">
-        <div class="hero-status">
-          <span class="dot" aria-hidden="true"></span>
-          Available for freelance work
-        </div>
-
-        <h1>I build practical AI and data systems for real business problems</h1>
-
-        <p class="hero-sub">
-          I help businesses turn messy data and AI ideas into working solutions
-          &mdash; from AI agents and RAG systems to data pipelines and SQL data warehouses.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">Let's work together</a>
-          <a class="btn btn-secondary" href="#projects">View my work</a>
-        </div>
-
-        <div class="hero-chips">
-          <span class="chip">AI &amp; RAG systems</span>
-          <span class="chip">Data engineering</span>
-          <span class="chip">SQL &amp; data warehousing</span>
-          <span class="chip">Machine learning</span>
-        </div>
-      </div>
-
-      <div class="hero-visual" aria-hidden="true">
-        <div class="hero-visual-label">
-          <span>system.trace</span>
-          <span>retail_analytics_copilot</span>
-        </div>
-
-        <div class="mini-flow">
-          <div class="mini-flow-node">User question</div>
-          <div class="mini-flow-arrow">&#8595;</div>
-          <div class="mini-flow-node">Query router</div>
-          <div class="mini-flow-arrow">&#8595;</div>
-
-          <div class="mini-flow-branch">
-            <div class="mini-flow-node gold">RAG retrieval</div>
-            <div class="mini-flow-node teal">SQL generation</div>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> DATA ENGINEER <span class="eyebrow-divider">/</span> AI/ML + BACKEND</p>
+          <h1 id="hero-title">I build data platforms and <span>intelligent applications.</span></h1>
+          <p class="hero-intro">I’m Mahmoud Nashaat, a Data Engineer working with Python, SQL, and Spark/PySpark across Azure and Databricks. I build data pipelines, dimensional models, and data-quality checks, with AI/ML and backend engineering as supporting strengths.<br><span class="training-meta">Computer Engineering Student · Ain Shams University · Expected 2027</span></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="mailto:mahmoudnashat801@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
           </div>
-
-          <div class="mini-flow-arrow">&#8595;</div>
-          <div class="mini-flow-node">Validated answer</div>
-        </div>
-
-        <div class="arch-tags" style="margin-top:16px; justify-content:flex-start;">
-          <span class="tech-badge" style="border-color:var(--line-dark); color:var(--on-ink-soft);">Confidence score</span>
-          <span class="tech-badge" style="border-color:var(--line-dark); color:var(--on-ink-soft);">Citations</span>
-          <span class="tech-badge" style="border-color:var(--line-dark); color:var(--on-ink-soft);">JSON trace</span>
-        </div>
-      </div>
-    </div>
-  </section>
- <!-- SERVICES -->
-<section id="services">
-  <div class="container">
-    <div class="section-head reveal">
-      <h2>What I can build</h2>
-      <p>
-        Practical systems that help businesses automate workflows, organize data,
-        and turn information into useful insights.
-      </p>
-    </div>
-
-    <div class="services-grid">
-
-      <article class="service-card reveal">
-        <span class="service-index">01</span>
-        <h3>AI Agents &amp; RAG Systems</h3>
-        <p>
-          Build AI systems that understand your data, retrieve the right
-          information, answer questions, and interact with business tools.
-        </p>
-        <ul class="service-list">
-          <li>AI agents</li>
-          <li>RAG systems</li>
-          <li>LLMs</li>
-          <li>Embeddings &amp; retrieval</li>
-          <li>Tool calling</li>
-          <li>LangGraph</li>
-          <li>DSPy</li>
-        </ul>
-      </article>
-
-      <article class="service-card reveal">
-        <span class="service-index">02</span>
-        <h3>Data Pipelines &amp; ETL</h3>
-        <p>
-          Turn messy data from different sources into clean, structured, and
-          reliable datasets ready for analytics and downstream applications.
-        </p>
-        <ul class="service-list">
-          <li>ETL pipelines</li>
-          <li>Data ingestion</li>
-          <li>Data cleaning</li>
-          <li>Data transformation</li>
-          <li>Processing workflows</li>
-        </ul>
-      </article>
-
-      <article class="service-card reveal">
-        <span class="service-index">03</span>
-        <h3>SQL Data Warehouses</h3>
-        <p>
-          Design data warehouses that turn raw operational data into structured
-          models built for reporting, analytics, and business intelligence.
-        </p>
-        <ul class="service-list">
-          <li>SQL Server</li>
-          <li>Data warehousing</li>
-          <li>Data modeling</li>
-          <li>Star schemas</li>
-          <li>Bronze/Silver/Gold</li>
-          <li>SQL analytics</li>
-        </ul>
-      </article>
-
-      <article class="service-card reveal">
-        <span class="service-index">04</span>
-        <h3>Machine Learning Solutions</h3>
-        <p>
-          Develop practical ML solutions that use your data to predict
-          outcomes, classify records, and detect important patterns or anomalies.
-        </p>
-        <ul class="service-list">
-          <li>Predictive modeling</li>
-          <li>Classification</li>
-          <li>Regression</li>
-          <li>Anomaly detection</li>
-          <li>Feature engineering</li>
-          <li>Model evaluation</li>
-        </ul>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- FEATURED PROJECTS -->
-<section id="projects">
-  <div class="container">
-    <div class="section-head reveal">
-      <h2>Selected work</h2>
-      <p>
-        A selection of systems I've designed and built end to end, focused on
-        AI, data engineering, analytics, and practical business use cases.
-      </p>
-    </div>
-
-    <!-- HERO PROJECT -->
-    <div class="project-hero-card reveal">
-      <div class="project-hero-copy">
-        <span class="project-flag">Featured project</span>
-        <h3>Retail Analytics Copilot</h3>
-        <p class="project-subtitle">Hybrid RAG + SQL AI agent</p>
-
-        <p class="project-desc">
-          A natural-language analytics assistant that lets users ask business
-          questions in plain English. It routes each question to RAG, SQL, or
-          a hybrid workflow, then plans, executes, repairs SQL, and produces
-          a validated answer with a confidence score.
-        </p>
-
-        <div class="tech-row">
-          <span class="tech-badge">Python</span>
-          <span class="tech-badge">LangGraph</span>
-          <span class="tech-badge">DSPy</span>
-          <span class="tech-badge">RAG</span>
-          <span class="tech-badge">SQL</span>
-          <span class="tech-badge">SQLite</span>
-          <span class="tech-badge">TF-IDF</span>
-          <span class="tech-badge">LLMs</span>
-        </div>
-
-        <div class="project-links">
-          <a class="btn btn-primary btn-sm" href="#case-copilot">
-            Read case study
-          </a>
-          <a
-            class="btn btn-secondary btn-sm"
-            href="https://github.com/MahmoudNashat950/-Retail-Analytics-Copilot-DSPy-LangGraph-"
-            target="_blank"
-            rel="noopener"
-          >
-            View on GitHub
-          </a>
-        </div>
-      </div>
-
-      <div class="project-hero-visual">
-        <div class="hero-visual-label">
-          <span>copilot.architecture</span>
-          <span>01&ndash;07</span>
-        </div>
-
-        <div class="mini-flow">
-          <div class="mini-flow-node">Business question</div>
-          <div class="mini-flow-arrow">&#8595;</div>
-
-          <div class="mini-flow-node">Router &amp; planner</div>
-          <div class="mini-flow-arrow">&#8595;</div>
-
-          <div class="mini-flow-branch">
-            <div class="mini-flow-node gold">RAG</div>
-            <div class="mini-flow-node teal">SQL</div>
+          <div class="hero-meta" aria-label="Areas of focus">
+            <span><i class="meta-dot meta-dot-primary" aria-hidden="true"></i> Data Engineering</span>
+            <span><i class="meta-dot" aria-hidden="true"></i> AI / ML</span>
+            <span><i class="meta-dot" aria-hidden="true"></i> Backend</span>
           </div>
-
-          <div class="mini-flow-arrow">&#8595;</div>
-          <div class="mini-flow-node">Execute &amp; validate</div>
-
-          <div class="mini-flow-arrow">&#8595;</div>
-          <div class="mini-flow-node">Answer + confidence</div>
         </div>
 
-        <div class="hero-visual-foot">
-          Architecture, evaluation, and engineering details below
-        </div>
-      </div>
-    </div>
-
-    <!-- OTHER PROJECTS -->
-    <div class="projects-grid">
-
-      <article class="project-card reveal">
-        <span class="project-flag">Data engineering</span>
-        <h3>Data Warehouse &amp; Analytics</h3>
-        <p class="project-subtitle">SQL Server medallion data warehouse</p>
-
-        <p class="project-desc">
-          A Bronze/Silver/Gold data warehouse that ingests ERP and CRM data,
-          cleans and transforms it, and models the result into a star schema
-          ready for analytics.
-        </p>
-
-        <div class="tech-row">
-          <span class="tech-badge">SQL Server</span>
-          <span class="tech-badge">T-SQL</span>
-          <span class="tech-badge">ETL</span>
-          <span class="tech-badge">Data modeling</span>
-          <span class="tech-badge">Data warehousing</span>
-        </div>
-
-        <div class="project-links">
-          <a class="btn btn-primary btn-sm" href="#case-warehouse">
-            Read case study
-          </a>
-          <a
-            class="btn btn-secondary btn-sm"
-            href="https://github.com/MahmoudNashat950/sql-data-warehouse-project"
-            target="_blank"
-            rel="noopener"
-          >
-            GitHub
-          </a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <span class="project-flag">Machine learning</span>
-        <h3>Credit Card Fraud Detection</h3>
-
-        <p class="project-desc">
-          A machine learning pipeline for detecting fraudulent transactions,
-          with a focus on class imbalance, feature preparation, and model
-          evaluation.
-        </p>
-
-        <div class="tech-row">
-          <span class="tech-badge">Python</span>
-          <span class="tech-badge">Pandas</span>
-          <span class="tech-badge">NumPy</span>
-          <span class="tech-badge">Scikit-learn</span>
-          <span class="tech-badge">Matplotlib</span>
-        </div>
-
-        <div class="project-links">
-          <a
-            class="btn btn-secondary btn-sm"
-            href="https://github.com/MahmoudNashat950/credit_fraud_project"
-            target="_blank"
-            rel="noopener"
-          >
-            GitHub
-          </a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <span class="project-flag">Machine learning</span>
-        <h3>NYC Taxi Trip Duration Prediction</h3>
-
-        <p class="project-desc">
-          A regression pipeline that predicts taxi trip duration using
-          engineered spatial and temporal features.
-        </p>
-
-        <div class="tech-row">
-          <span class="tech-badge">Python</span>
-          <span class="tech-badge">Pandas</span>
-          <span class="tech-badge">NumPy</span>
-          <span class="tech-badge">Scikit-learn</span>
-          <span class="tech-badge">Matplotlib</span>
-        </div>
-
-        <div class="project-links">
-          <a
-            class="btn btn-secondary btn-sm"
-            href="https://github.com/MahmoudNashat950/Kaggle-New-York-City-Taxi-Trip-Duration"
-            target="_blank"
-            rel="noopener"
-          >
-            GitHub
-          </a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <span class="project-flag">Software engineering</span>
-        <h3>Marketplace Platform</h3>
-
-        <p class="project-desc">
-          A full-stack marketplace built with a .NET Web API and React
-          frontend, covering authentication, JWT authorization, clean
-          architecture, and a relational data layer.
-        </p>
-
-        <div class="tech-row">
-          <span class="tech-badge">C#</span>
-          <span class="tech-badge">ASP.NET Core</span>
-          <span class="tech-badge">SQL Server</span>
-          <span class="tech-badge">EF Core</span>
-          <span class="tech-badge">JWT</span>
-          <span class="tech-badge">React</span>
-        </div>
-
-        <div class="project-links">
-          <a
-            class="btn btn-secondary btn-sm"
-            href="https://github.com/MahmoudNashat950/MarketplaceBackend"
-            target="_blank"
-            rel="noopener"
-          >
-            Backend
-          </a>
-          <a
-            class="btn btn-secondary btn-sm"
-            href="https://github.com/MahmoudNashat950/Ecommerce-frontend"
-            target="_blank"
-            rel="noopener"
-          >
-            Frontend
-          </a>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
- <!-- CASE STUDIES -->
-<section id="case-studies">
-  <div class="container">
-    <div class="section-head reveal">
-      <h2>Case studies</h2>
-      <p>
-        A closer look at how I approach real engineering problems — from
-        defining the solution to designing the architecture, building the
-        system, and evaluating the result.
-      </p>
-    </div>
-
-    <!-- RETAIL ANALYTICS COPILOT -->
-    <article class="case-study reveal" id="case-copilot">
-      <div class="case-head">
-        <div>
-          <span class="project-flag">Featured case study</span>
-          <h3>Retail Analytics Copilot</h3>
-          <p class="project-subtitle">Hybrid RAG + SQL AI agent</p>
-        </div>
-
-        <a
-          class="btn btn-secondary btn-sm"
-          href="https://github.com/MahmoudNashat950/-Retail-Analytics-Copilot-DSPy-LangGraph-"
-          target="_blank"
-          rel="noopener"
-        >
-          View repository
-        </a>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">01</span>
-          <h4>The problem</h4>
-        </div>
-
-        <p>
-          Business questions can require information from different sources.
-          Some answers live in unstructured knowledge such as product
-          documentation and policies, while others require querying structured
-          sales data. Switching between tools and writing queries manually
-          makes this process slower and harder to scale.
-        </p>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">02</span>
-          <h4>The solution</h4>
-        </div>
-
-        <p>
-          I built a natural-language analytics assistant that determines how
-          each question should be answered. It can use RAG, SQL, or both,
-          while handling planning, SQL execution, query repair, answer
-          synthesis, and confidence scoring as part of the workflow.
-        </p>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">03</span>
-          <h4>Architecture</h4>
-        </div>
-
-        <div class="arch-diagram">
-          <div class="arch-node">Business question</div>
-
-          <div class="arch-arrow">&#8595;</div>
-
-          <div class="arch-node">
-            Query router &amp; planner
+        <div class="hero-art" role="img" aria-label="Illustration of source data flowing through a lakehouse into analytics and applications">
+          <div class="art-topline">
+            <span class="mono-label">DATA SYSTEMS / 01</span>
+            <span class="art-live"><i aria-hidden="true"></i> BUILT IN LAYERS</span>
           </div>
-
-          <div class="arch-arrow">&#8595;</div>
-
-          <div class="arch-branch-label">
-            Router chooses one or both paths
-          </div>
-
-          <div class="arch-branch">
-            <div class="arch-node gold">
-              RAG retrieval
-              <span class="arch-note">Embeddings + TF-IDF</span>
+          <div class="flow-map">
+            <div class="flow-source">
+              <span class="flow-icon" aria-hidden="true">↘</span>
+              <span><small>INPUT</small><strong>Raw sources</strong></span>
+              <span class="flow-port" aria-hidden="true"></span>
             </div>
-
-            <div class="arch-node teal">
-              SQL generation
-              <span class="arch-note">NL &rarr; SQL + repair loop</span>
+            <div class="flow-connector" aria-hidden="true"><span></span></div>
+            <div class="flow-lake">
+              <div class="lake-title"><span class="lake-icon" aria-hidden="true">▦</span><span><small>DATA PLATFORM</small><strong>Lakehouse</strong></span></div>
+              <div class="lake-layers" aria-label="Bronze, Silver, and Gold data layers">
+                <span class="layer-bronze">BRONZE</span><span class="layer-silver">SILVER</span><span class="layer-gold">GOLD</span>
+              </div>
+              <span class="flow-port" aria-hidden="true"></span>
+            </div>
+            <div class="flow-connector" aria-hidden="true"><span></span></div>
+            <div class="flow-outputs">
+              <div class="flow-output"><i class="output-mark output-mark-chart" aria-hidden="true"></i><span><small>INSIGHT</small><strong>Analytics</strong></span></div>
+              <div class="flow-output"><i class="output-mark output-mark-ai" aria-hidden="true"></i><span><small>INTERFACE</small><strong>AI / APIs</strong></span></div>
             </div>
           </div>
+          <div class="art-bottomline"><span>ENGINEERED FOR CLARITY</span><span class="art-coordinates">30°02′N&nbsp; 31°14′E</span></div>
+          <div class="art-orbit" aria-hidden="true"></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#projects"><span aria-hidden="true"></span> SCROLL TO EXPLORE</a>
+    </section>
 
-          <div class="arch-arrow">&#8595;</div>
-
-          <div class="arch-node">
-            Execution &amp; answer synthesis
+    <section class="projects-section section-pad" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="section-index">01</span> SELECTED WORK</p>
+            <h2 id="projects-title">Systems built to move<br class="desktop-break"> data forward.</h2>
           </div>
+          <p class="section-intro">A closer look at data platforms first, followed by intelligent applications and backend work.</p>
+        </div>
 
-          <div class="arch-arrow">&#8595;</div>
-
-          <div class="arch-node">
-            Validated answer
-
-            <div class="arch-tags">
-              <span class="tech-badge">Confidence score</span>
-              <span class="tech-badge">Citations</span>
-              <span class="tech-badge">JSON trace</span>
+        <article class="project-feature project-nyc reveal">
+          <div class="feature-copy">
+            <div class="project-kicker"><span class="project-number">01</span><span class="project-type">AZURE DATA ENGINEERING</span></div>
+            <h3>NYC Taxi<br>Analytics</h3>
+            <p class="project-description">A batch platform for NYC TLC Yellow Taxi data, enabling demand, revenue, and trip-performance analysis by time and taxi zone. The documented Azure path uses ADLS Gen2 Bronze/Silver/Gold, Databricks/PySpark, Data Factory, and an Azure SQL star schema. Quality checks remove exact duplicates, quarantine reversed timestamps, and validate dimension keys.</p>
+            <div class="tag-list" aria-label="Documented Azure results for August 2026">
+              <span>Azure · Aug 2026</span><span>3,336,716 raw records</span><span>3,336,706 Silver records</span><span>7,430 daily fact rows</span><span>99,566 hourly fact rows</span><span>0 unmatched keys</span>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">04</span>
-          <h4>Technologies</h4>
-        </div>
-
-        <div class="tech-row">
-          <span class="tech-badge">Python</span>
-          <span class="tech-badge">LangGraph</span>
-          <span class="tech-badge">DSPy</span>
-          <span class="tech-badge">RAG</span>
-          <span class="tech-badge">SQL</span>
-          <span class="tech-badge">SQLite</span>
-          <span class="tech-badge">TF-IDF</span>
-          <span class="tech-badge">LLMs</span>
-        </div>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">05</span>
-          <h4>Engineering highlights</h4>
-        </div>
-
-        <ul>
-          <li>
-            Intelligent routing between RAG, SQL, and hybrid workflows
-          </li>
-          <li>
-            Multi-step planning before execution
-          </li>
-          <li>
-            Natural-language-to-SQL generation with an automatic repair loop
-          </li>
-          <li>
-            Answer synthesis with citations and confidence scoring
-          </li>
-          <li>
-            Structured JSON execution traces for every run
-          </li>
-          <li>
-            Evaluation workflow for measuring system accuracy
-          </li>
-        </ul>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">06</span>
-          <h4>Evaluation &amp; results</h4>
-        </div>
-
-        <div class="metric-row">
-          <div class="metric-card">
-            <div class="metric-value">100%</div>
-            <div class="metric-label">
-              Format-adherence accuracy across 7 DSPy test cases
+            <p class="project-description">Separate local implementation (README-reported, Jan–Sep 2026): 33,579,370 trips, with 66,022 daily and 996,043 hourly fact rows. Its monthly PySpark workflow uses Airflow/Docker and PostgreSQL; these are not Azure results.</p>
+            <div class="tag-list" aria-label="Azure technologies used">
+              <span>Azure Data Lake Gen2</span><span>Databricks</span><span>PySpark</span><span>Data Factory</span><span>Azure SQL</span>
             </div>
+            <p class="project-description"><strong>My Role:</strong> Responsible for the end-to-end technical implementation within the project team, covering Azure ingestion and transformations, pipeline orchestration, dimensional modeling, and data-quality validation across Azure and local workflows.</p>
+            <a class="project-link" href="https://github.com/MahmoudNashat950/nyc-taxi-analytics" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
           </div>
-
-          <div class="metric-card">
-            <div class="metric-value">6 / 6</div>
-            <div class="metric-label">
-              Evaluation questions answered correctly
+          <div class="diagram-panel diagram-nyc" role="img" aria-label="Azure Data Factory coordinates the NYC Taxi pipeline: TLC Parquet records flow into ADLS Gen2 Bronze, Silver, and Gold layers, are transformed with Databricks and PySpark, and are served from an Azure SQL star schema">
+            <div class="diagram-header"><span>NYC_TAXI / AZURE_FLOW</span><span>ADF / PIPELINE COORDINATION</span></div>
+            <div class="diagram-flow">
+              <div class="diagram-node source-node"><span class="node-symbol" aria-hidden="true">▤</span><span><small>SOURCE</small><strong>TLC Yellow Taxi</strong><em>Parquet records</em></span></div>
+              <div class="diagram-wire" aria-hidden="true"></div>
+              <div class="diagram-node lake-node"><span class="node-symbol" aria-hidden="true">▦</span><span><small>STORAGE</small><strong>ADLS Gen2</strong><em>Bronze → Silver → Gold</em></span><i class="status-pip" aria-hidden="true"></i></div>
+              <div class="diagram-wire" aria-hidden="true"></div>
+              <div class="diagram-node"><span class="node-symbol" aria-hidden="true">⌘</span><span><small>TRANSFORM</small><strong>Databricks / PySpark</strong></span></div>
+              <div class="diagram-wire" aria-hidden="true"></div>
+              <div class="diagram-node target-node"><span class="node-symbol" aria-hidden="true">▥</span><span><small>SERVE</small><strong>Azure SQL</strong><em>Star schema</em></span><span class="target-badge">DIMENSIONAL MODEL</span></div>
             </div>
+            <div class="diagram-footer"><span>DATA QUALITY · QUARANTINE · AGGREGATES</span><span class="diagram-signal" aria-hidden="true"></span></div>
           </div>
-        </div>
-      </div>
+        </article>
 
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">07</span>
-          <h4>Repository</h4>
-        </div>
-
-        <a
-          class="btn btn-primary btn-sm"
-          href="https://github.com/MahmoudNashat950/-Retail-Analytics-Copilot-DSPy-LangGraph-"
-          target="_blank"
-          rel="noopener"
-        >
-          View repository
-        </a>
-      </div>
-    </article>
-
-    <!-- DATA WAREHOUSE -->
-    <article class="case-study reveal" id="case-warehouse">
-      <div class="case-head">
-        <div>
-          <span class="project-flag">Data engineering case study</span>
-          <h3>Data Warehouse &amp; Analytics</h3>
-          <p class="project-subtitle">SQL Server medallion data warehouse</p>
-        </div>
-
-        <a
-          class="btn btn-secondary btn-sm"
-          href="https://github.com/MahmoudNashat950/sql-data-warehouse-project"
-          target="_blank"
-          rel="noopener"
-        >
-          View repository
-        </a>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">01</span>
-          <h4>The problem</h4>
-        </div>
-
-        <p>
-          Raw ERP and CRM exports often arrive as separate CSV files with
-          inconsistent naming, formats, and data quality. Working directly
-          with these files makes reliable analysis difficult and creates
-          unnecessary complexity for downstream queries.
-        </p>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">02</span>
-          <h4>The solution</h4>
-        </div>
-
-        <p>
-          I designed a medallion data architecture that separates raw
-          ingestion, data transformation, and analytics. The pipeline cleans
-          and standardizes the source data before modeling it into a
-          query-ready star schema.
-        </p>
-      </div>
-
-  <div class="case-block">
-  <div class="case-block-head">
-    <span class="case-num">03</span>
-    <h4>Architecture</h4>
-  </div>
-
-  <div class="architecture-image">
-    <img
-      src="assests/architecture.png"
-      alt="Data warehouse architecture showing ERP and CRM source data flowing through Bronze, Silver, and Gold layers into the analytical model"
-    >
-    <p class="architecture-caption">
-      Medallion data warehouse architecture showing the flow from ERP and CRM
-      source data through Bronze, Silver, and Gold layers into the analytical model.
-    </p>
-  </div>
-</div>
-
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">04</span>
-          <h4>Technologies</h4>
-        </div>
-
-        <div class="tech-row">
-          <span class="tech-badge">SQL Server</span>
-          <span class="tech-badge">T-SQL</span>
-          <span class="tech-badge">ETL</span>
-          <span class="tech-badge">Data modeling</span>
-          <span class="tech-badge">Data warehousing</span>
-        </div>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">05</span>
-          <h4>Engineering highlights</h4>
-        </div>
-
-        <ul>
-          <li>
-            Bronze layer for raw, unmodified source ingestion
-          </li>
-          <li>
-            Silver layer for cleansing, standardization, and transformation
-          </li>
-          <li>
-            Gold layer for analytics-ready data
-          </li>
-          <li>
-            Data validation rules across the transformation pipeline
-          </li>
-          <li>
-            Star schema with fact and dimension tables
-          </li>
-          <li>
-            Documented data catalog and consistent naming conventions
-          </li>
-        </ul>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">06</span>
-          <h4>Outcome</h4>
-        </div>
-
-        <p>
-          The result is a documented, query-ready data warehouse with
-          structured Gold-layer tables, fact and dimension models, a data
-          catalog, and consistent naming conventions. The complete
-          implementation and documentation are available in the repository.
-        </p>
-      </div>
-
-      <div class="case-block">
-        <div class="case-block-head">
-          <span class="case-num">07</span>
-          <h4>Repository</h4>
-        </div>
-
-        <a
-          class="btn btn-primary btn-sm"
-          href="https://github.com/MahmoudNashat950/sql-data-warehouse-project"
-          target="_blank"
-          rel="noopener"
-        >
-          View repository
-        </a>
-      </div>
-    </article>
-
-  </div>
-</section>
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="container">
-      <div class="section-head reveal">
-        <h2>Skills</h2>
-        <p>The tools and technologies behind the systems above, grouped by what they're used for.</p>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-group reveal">
-          <h3>AI / LLM</h3>
-          <ul class="skill-chips">
-            <li>LLMs</li><li>RAG</li><li>AI agents</li><li>Agentic AI</li><li>Prompt engineering</li><li>Embeddings</li><li>Retrieval</li><li>Tool calling</li><li>AI evaluation</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3>AI frameworks</h3>
-          <ul class="skill-chips">
-            <li>LangGraph</li><li>DSPy</li><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Scikit-learn</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Data engineering</h3>
-          <ul class="skill-chips">
-            <li>SQL</li><li>SQL Server</li><li>ETL</li><li>Data pipelines</li><li>Data modeling</li><li>Data warehousing</li><li>Pandas</li><li>NumPy</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Software engineering</h3>
-          <ul class="skill-chips">
-            <li>Python</li><li>C#</li><li>C++</li><li>JavaScript</li><li>REST APIs</li><li>ASP.NET Core</li><li>EF Core</li><li>Git</li><li>GitHub</li><li>Docker</li><li>Linux</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <div class="section-head reveal">
-        <h2>Experience</h2>
-        <p>Practical, hands-on roles across AI and software development.</p>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-role">AI Engineer Intern</div>
-          <div class="timeline-org">Elevvo</div>
-          <p class="timeline-desc">Hands-on internship applying AI and machine learning techniques to practical project work.</p>
-          <div class="timeline-tags">
-            <span class="tech-badge">AI</span><span class="tech-badge">Machine learning</span>
+        <article class="project-feature project-hm reveal">
+          <div class="feature-copy">
+            <div class="project-kicker"><span class="project-number">02</span><span class="project-type">LAKEHOUSE / ANALYTICS</span></div>
+            <h3>H&amp;M E-commerce<br>Data Engineering</h3>
+            <p class="project-description">An Azure Databricks/Spark Delta lakehouse that transforms H&amp;M source data through Bronze, Silver, and Gold into consistent product, customer, and transaction models for sales and customer-behavior analytics. Quality checks cover 11 Gold tables.</p>
+            <div class="tag-list" aria-label="Source dataset size, not verified pipeline output">
+              <span>Source dataset size</span><span>31,788,324 transactions</span><span>1,371,980 customers</span><span>105,542 articles</span>
+            </div>
+            <p class="project-description"><strong>Latest README-reported execution:</strong> 102 checks passed, 0 warnings, 0 failures.</p>
+            <div class="tag-list" aria-label="Technologies used">
+              <span>Azure Databricks</span><span>Apache Spark</span><span>Delta Lake</span><span>ADLS Gen2</span><span>Databricks AI/BI</span>
+            </div>
+            <p class="project-description"><strong>My Role:</strong> As part of the project team, I was responsible for the end-to-end Azure Databricks/Spark implementation, from source ingestion through Delta Bronze–Silver–Gold transformations, dimensional modeling, analytical marts, and data-quality validation.</p>
+            <a class="project-link" href="https://github.com/MahmoudNashat950/hm-ecommerce-data-engineering" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
           </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-role">Software Development Trainee</div>
-          <div class="timeline-org">ITI</div>
-          <p class="timeline-desc">Structured software development training covering backend engineering, relational databases, and API design.</p>
-          <div class="timeline-tags">
-            <span class="tech-badge">C#</span><span class="tech-badge">ASP.NET Core</span><span class="tech-badge">EF Core</span><span class="tech-badge">SQL Server</span><span class="tech-badge">APIs</span>
+          <div class="hm-visual" role="img" aria-label="H and M lakehouse diagram showing raw transaction data moving through Bronze, Silver, and Gold Delta Lake layers into dimensional models and business intelligence">
+            <div class="hm-visual-top"><span class="mono-label">HM_LAKEHOUSE / V01</span><span class="hm-spark" aria-hidden="true">✳</span></div>
+            <div class="hm-data-label"><span>TRANSACTION DATASET</span><span class="hm-data-line"></span><span>RAW → TRUSTED</span></div>
+            <div class="hm-layers">
+              <div class="hm-layer hm-bronze"><span class="hm-layer-code">01</span><span><small>RAW INGESTION</small><strong>Bronze</strong><em>Delta tables</em></span><span class="hm-layer-arrow" aria-hidden="true">↘</span></div>
+              <div class="hm-layer hm-silver"><span class="hm-layer-code">02</span><span><small>CLEAN &amp; STANDARDIZE</small><strong>Silver</strong><em>Validated transactions</em></span><span class="hm-layer-arrow" aria-hidden="true">↘</span></div>
+              <div class="hm-layer hm-gold"><span class="hm-layer-code">03</span><span><small>MODEL &amp; ANALYZE</small><strong>Gold</strong><em>Facts · dimensions · marts</em></span><span class="hm-layer-arrow" aria-hidden="true">↘</span></div>
+            </div>
+            <div class="hm-output"><span class="hm-output-icon" aria-hidden="true">▥</span><span><small>BUSINESS INTELLIGENCE</small><strong>Databricks AI/BI Dashboard</strong></span><span class="hm-output-arrow" aria-hidden="true">↗</span></div>
+            <div class="hm-visual-footer"><span>SPARK</span><span>DELTA LAKE</span><span>DATA QUALITY</span></div>
           </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-role">.NET Development Intern</div>
-          <div class="timeline-org">Codveda Technologies</div>
-          <p class="timeline-desc">.NET development internship focused on C# and backend development fundamentals.</p>
-          <div class="timeline-tags">
-            <span class="tech-badge">C#</span><span class="tech-badge">.NET</span>
+        </article>
+
+        <article class="project-feature project-copilot reveal">
+          <div class="feature-copy">
+            <div class="project-kicker"><span class="project-number">03</span><span class="project-type">AI-ASSISTED ANALYTICS</span></div>
+            <h3>Retail Analytics<br>Copilot</h3>
+            <p class="project-description">A Python prototype for retail questions: rule-based routing sends each query to TF-IDF retrieval over Markdown documents or predefined SQLite SQL, supporting reference lookup and selected KPI queries. Responses include typed output, citations, confidence heuristics, and JSON traces.</p>
+            <div class="tag-list" aria-label="Technologies used">
+              <span>Python</span><span>Rule-based routing</span><span>TF-IDF</span><span>SQLite</span><span>Typed responses</span>
+            </div>
+            <a class="project-link" href="https://github.com/MahmoudNashat950/-Retail-Analytics-Copilot-DSPy-LangGraph-" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
           </div>
+          <div class="copilot-visual" role="img" aria-label="Retail Analytics Copilot routes each question to either document retrieval or SQLite SQL, then returns a typed answer with citations">
+            <div class="copilot-top"><span class="mono-label">QUERY_ROUTER / RETAIL</span><span class="copilot-status">ONE ROUTE PER QUERY</span></div>
+            <div class="copilot-question"><span class="copilot-question-mark" aria-hidden="true">?</span><span><small>BUSINESS QUESTION</small><strong>What’s driving the change?</strong></span></div>
+            <div class="copilot-branch-line" aria-hidden="true"></div>
+            <div class="copilot-branches">
+              <div class="copilot-branch copilot-rag"><span class="branch-glyph" aria-hidden="true">⌕</span><small>DOCUMENTS</small><strong>TF-IDF retrieval</strong><em>DOCUMENT RETRIEVAL</em></div>
+              <div class="copilot-branch copilot-sql"><span class="branch-glyph" aria-hidden="true">▤</span><small>STRUCTURED DATA</small><strong>SQLite query</strong><em>SQL</em></div>
+            </div>
+            <div class="copilot-merge" aria-hidden="true"><span></span></div>
+            <div class="copilot-answer"><span class="answer-check" aria-hidden="true">✓</span><span><small>TRACEABLE RESPONSE</small><strong>Answer <i>+</i> citations</strong></span><span class="answer-dots" aria-hidden="true">···</span></div>
+            <div class="copilot-footer"><span>PYTHON</span><span>RULE-BASED ROUTING</span><span>JSON TRACE</span></div>
+          </div>
+        </article>
+
+        <div class="supporting-heading reveal">
+          <div><p class="eyebrow"><span class="section-index">04</span> MORE ENGINEERING WORK</p><h3>Supporting projects</h3></div>
+          <p>Further data-pipeline, machine-learning, backend, and ongoing IoT proof-of-concept work.</p>
+        </div>
+        <div class="support-grid">
+          <article class="support-card reveal">
+            <div class="support-card-top"><span class="support-icon" aria-hidden="true">⌁</span><span class="support-category">DATA ORCHESTRATION</span></div>
+            <h4>Airflow + dbt + Snowflake</h4>
+            <p>Airflow orchestrates dbt transformations and tests in Snowflake to build staging models and a daily-grain order-revenue mart for downstream reporting.</p>
+            <div class="support-tags"><span>Airflow</span><span>dbt</span><span>Snowflake</span></div>
+            <a class="support-link" href="https://github.com/MahmoudNashat950/airflow-dbt-snowflake-pipeline" target="_blank" rel="noopener noreferrer" aria-label="View Airflow, dbt, and Snowflake pipeline on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="support-card reveal">
+            <div class="support-card-top"><span class="support-icon" aria-hidden="true">⌗</span><span class="support-category">ML / API</span></div>
+            <h4>Credit Fraud Detection API</h4>
+            <p>A transaction risk-scoring prototype: a 10-feature soft-voting ensemble is served through FastAPI and Docker, with its decision threshold selected on validation data.</p>
+            <div class="support-tags"><span>Scikit-learn</span><span>FastAPI</span><span>Docker</span></div>
+            <a class="support-link" href="https://github.com/MahmoudNashat950/credit_fraud_project" target="_blank" rel="noopener noreferrer" aria-label="View Credit Fraud Detection API on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="support-card reveal">
+            <div class="support-card-top"><span class="support-icon" aria-hidden="true">▱</span><span class="support-category">BACKEND ENGINEERING</span></div>
+            <h4>Marketplace Backend</h4>
+            <p>An ASP.NET Core API project for product, order, and review workflows, with role-authorized controllers. The README describes a Clean Architecture structure.</p>
+            <div class="support-tags"><span>ASP.NET Core</span><span>REST APIs</span><span>JWT authorization</span></div>
+            <a class="support-link" href="https://github.com/MahmoudNashat950/MarketplaceBackend" target="_blank" rel="noopener noreferrer" aria-label="View Marketplace Backend on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="support-card support-card-ongoing reveal">
+            <div class="support-card-top"><span class="support-icon" aria-hidden="true">⌁</span><span class="status-pill"><i aria-hidden="true"></i> ONGOING POC</span></div>
+            <h4>NexusCore</h4>
+            <p>An ongoing smart-building telemetry POC with Docker Compose services for Mosquitto and TimescaleDB, typed schemas, migrations, transactional event deduplication, and newer-event device-state updates.</p>
+            <div class="support-tags"><span>IoT</span><span>TimescaleDB</span><span>Pydantic</span><span>Docker Compose</span></div>
+            <a class="support-link" href="https://github.com/MahmoudNashat950/nexuscore-data-platform" target="_blank" rel="noopener noreferrer" aria-label="View ongoing NexusCore proof of concept on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EDUCATION & ACHIEVEMENTS -->
-  <section id="education">
-    <div class="container">
-      <div class="section-head reveal">
-        <h2>Education &amp; achievements</h2>
-      </div>
-      <div class="edu-ach-grid">
-        <div class="edu-card reveal">
-          <h3>Dual degree program</h3>
-          <p>Ain Shams University &amp; University of East London</p>
-          <div class="edu-meta">Expected graduation &mdash; 2027</div>
+    <section class="focus-section section-pad" id="focus" aria-labelledby="focus-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span class="section-index">02</span> ENGINEERING FOCUS</p><h2 id="focus-title">Data first.<br>Systems end to end.</h2></div>
+          <p class="section-intro">A focused toolkit and connected engineering disciplines, grounded in the projects above.</p>
         </div>
-        <div class="ach-list reveal">
-          <div class="ach-item"><strong>Scholarship</strong>Sawiris Distinction Scholarship</div>
-          <div class="ach-item"><strong>Ranking</strong>Top 50 nationwide</div>
-          <div class="ach-item"><strong>IELTS</strong>Band 6</div>
-          <div class="ach-item"><strong>Problem solving</strong>200+ competitive programming &amp; algorithmic problems solved</div>
+        <div class="focus-grid">
+          <article class="focus-card focus-primary reveal">
+            <div class="focus-card-head"><span class="focus-index">01</span><span class="focus-symbol" aria-hidden="true">▦</span></div>
+            <h3>Data Engineering</h3>
+            <p>End-to-end batch pipelines, lakehouse transformations, dimensional models, orchestration, and data-quality checks.</p>
+            <ul class="skill-list"><li>Python</li><li>SQL</li><li>Spark / PySpark</li><li>Azure</li><li>Databricks</li><li>Delta Lake</li><li>Dimensional modeling</li><li>Airflow / dbt</li><li>Data quality</li></ul>
+          </article>
+          <article class="focus-card reveal">
+            <div class="focus-card-head"><span class="focus-index">02</span><span class="focus-symbol" aria-hidden="true">✳</span></div>
+            <h3>AI / Machine Learning</h3>
+            <p>Supporting capabilities in practical machine-learning workflows, document retrieval, and model/API serving.</p>
+            <ul class="skill-list"><li>Scikit-learn</li><li>Classification</li><li>TF-IDF retrieval</li><li>SQL analytics</li><li>FastAPI</li></ul>
+          </article>
+          <article class="focus-card reveal">
+            <div class="focus-card-head"><span class="focus-index">03</span><span class="focus-symbol" aria-hidden="true">⌘</span></div>
+            <h3>Backend Engineering</h3>
+            <p>Supporting API and application work represented by backend and model-serving prototypes.</p>
+            <ul class="skill-list"><li>ASP.NET Core</li><li>REST APIs</li><li>JWT authorization</li><li>Docker</li></ul>
+          </article>
+        </div>
+        <p class="skills-note reveal">Technologies shown here reflect the selected portfolio projects.</p>
+      </div>
+    </section>
+
+    <section class="training-section section-pad" id="training" aria-labelledby="training-title">
+      <div class="container training-layout">
+        <div class="training-intro reveal">
+          <p class="eyebrow"><span class="section-index">03</span> TECHNICAL TRAINING</p>
+          <h2 id="training-title">Building my<br>ML foundation.</h2>
+          <p>One focused training program in machine learning.</p>
+        </div>
+        <article class="training-card reveal">
+          <div class="training-card-line" aria-hidden="true"></div>
+          <div class="training-card-content">
+            <div class="training-meta"><span>9 MONTHS</span><span class="training-dot" aria-hidden="true"></span><span>TRAINING</span></div>
+            <h3>Machine Learning Trainee</h3>
+            <p class="training-org">CSKILLED</p>
+            <p class="training-description">Training covering Classical Machine Learning and an Introduction to Deep Learning.</p>
+            <div class="training-topics"><span>Classical Machine Learning</span><span>Introduction to Deep Learning</span></div>
+          </div>
+          <span class="training-mark" aria-hidden="true">ML<span>/</span></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="training-section section-pad" id="education" aria-labelledby="education-title">
+      <div class="container training-layout">
+        <div class="training-intro reveal">
+          <p class="eyebrow"><span class="section-index">04</span> EDUCATION</p>
+          <h2 id="education-title">Computer Engineering<br>at Ain Shams.</h2>
+          <p>Expected graduation in 2027.</p>
+        </div>
+        <article class="training-card reveal">
+          <div class="training-card-line" aria-hidden="true"></div>
+          <div class="training-card-content">
+            <div class="training-meta"><span>EXPECTED 2027</span><span class="training-dot" aria-hidden="true"></span><span>EDUCATION</span></div>
+            <h3>Ain Shams University</h3>
+            <p class="training-org">Computer Engineering</p>
+            <p class="training-description">GPA: 3.29 / 4.00</p>
+            <div class="training-topics"><span>Sawiris Distinction Scholar</span><span>Top 50 nationwide</span></div>
+          </div>
+          <span class="training-mark" aria-hidden="true">CE<span>/</span></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about-heading reveal">
+          <p class="eyebrow"><span class="section-index">05</span> A LITTLE ABOUT MY WORK</p>
+          <h2 id="about-title">Make data useful.<br>Make systems clear.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p class="about-lead">I’m Mahmoud, a Data Engineer focused on Python, SQL, and Spark/PySpark for practical data platforms.</p>
+          <p>My selected work covers Azure and Databricks pipelines, Bronze–Silver–Gold lakehouse workflows, dimensional modeling, orchestration, and data-quality checks. AI/ML and backend projects are supporting strengths.</p>
+          <p>I value clear data movement, validated transformations, and explicit project status—especially where work remains a proof of concept.</p>
+          <a class="text-link" href="#projects">See the projects <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container about-wrap">
-      <div class="section-head reveal" style="margin-bottom:0;">
-        <h2>About</h2>
-      </div>
-      <div class="about-copy reveal">
-        <p>I'm an AI &amp; Data Engineer based in Egypt, currently completing a dual degree between Ain Shams University and the University of East London. I build the systems businesses actually need in order to work with their data &mdash; pipelines that clean and move it, warehouses that structure it, and AI agents that can answer questions about it in plain language.</p>
-        <p>My work sits across four areas: AI and RAG systems, data engineering, SQL and data warehousing, and machine learning &mdash; using tools like Python, SQL Server, LangGraph, DSPy, and scikit-learn. I like problems that start out messy: scattered CSV exports, a knowledge base nobody has time to search, a spreadsheet that should really be a database.</p>
-        <p>If you have a data or AI problem and need someone who can scope it, build it, and explain how it works, I'd like to hear about it.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="contact-section">
-    <div class="container contact-inner">
-      <div>
-        <div class="section-mark reveal">Get in touch</div>
-        <h2 class="reveal">Let's work together</h2>
-        <div class="section-head reveal" style="margin-top:14px;">
-          <p>If you have a data, AI, automation, or analytics problem, let's talk about it.</p>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal">
+          <p class="eyebrow"><span class="section-index">06</span> NEXT STEP</p>
+          <h2 id="contact-title">Let’s build<br>something useful.</h2>
+          <p>Have a data platform, analytics, AI, or backend project in mind? Get in touch.</p>
+          <a class="button button-primary contact-button" href="mailto:mahmoudnashat801@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="contact-actions reveal">
-          <a class="btn btn-primary-on-ink" href="mailto:mahmoudnashat801@gmail.com">Email me</a>
-          <a class="btn btn-ghost-on-ink" href="https://github.com/MahmoudNashat950" target="_blank" rel="noopener">View my GitHub</a>
+        <div class="contact-links reveal">
+          <a href="mailto:mahmoudnashat801@gmail.com"><span class="contact-label">EMAIL</span><span class="contact-value">mahmoudnashat801@gmail.com</span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://github.com/MahmoudNashat950" target="_blank" rel="noopener noreferrer"><span class="contact-label">GITHUB</span><span class="contact-value">MahmoudNashat950</span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/mahmoud-nashaat/" target="_blank" rel="noopener noreferrer"><span class="contact-label">LINKEDIN</span><span class="contact-value">mahmoud-nashaat</span><span class="contact-arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="contact-links reveal">
-        <a class="contact-link" href="https://github.com/MahmoudNashat950" target="_blank" rel="noopener">
-          <span>GitHub</span><span>github.com/MahmoudNashat950</span>
-        </a>
-    <a class="contact-link" href="https://www.linkedin.com/in/mahmoud-nashaat/" target="_blank" rel="noopener">
-  <span>LinkedIn</span><span>linkedin.com/in/mahmoud-nashaat</span>
-</a>
-     <a class="contact-link" href="mailto:mahmoudnashat801@gmail.com">
-  <span>Email</span><span>mahmoudnashat801@gmail.com</span>
-</a>
-      </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-</main>
-
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">Mahmoud Nashaat &mdash; AI &amp; Data Engineer</div>
-    <div class="footer-links">
-      <a href="https://github.com/MahmoudNashat950" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/mahmoud-nashaat/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="mailto:mahmoudnashat801@gmail.com">Email</a>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#home">Mahmoud Nashaat<span>.</span></a>
+      <p>Data Engineering <i aria-hidden="true">·</i> AI / ML <i aria-hidden="true">·</i> Backend</p>
+      <span class="footer-copyright">© <span id="footYear">2026</span> Mahmoud Nashaat</span>
     </div>
-    <div class="footer-note">
-      <span id="footYear">2026</span> Mahmoud Nashaat. Built with HTML, CSS &amp; JavaScript &mdash; deployed on GitHub Pages.
-    </div>
-  </div>
-</footer>
+  </footer>
 
-<script src="js/main.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
